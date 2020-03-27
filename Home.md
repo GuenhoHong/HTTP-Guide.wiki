@@ -115,6 +115,10 @@ Best : 지속 커넥션은 병렬 커넥션과 함께 사용될때 가장 효과
 
 따라서 Connection: Keep-Alive 헤더가 없으면 클라이언트는 Keep-alive를 지원하지 않고 서버 커넥션을 끊을거라 추정한다.
 
+* Keep-alive는 커넥션을 유지하기를 바라는 요청일 뿐이다. 무조건, 그것을 따를 필요는 없다.
+
+* Keep-alive는 기본으로 사용되지는 않는다. 계속 사용하기 위해 Connection:keep-alive 요청 헤더를 보내야 한다.
+
 
 
 
