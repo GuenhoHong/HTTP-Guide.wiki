@@ -26,6 +26,8 @@
 
 (7) 브라우저가 커넥션을 끊는다.
 
+https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FbDT28j%2FbtqxAd7fkDT%2FHDE38N270DpYtlZDFZXrAK%2Fimg.png
+
 * 4.1.1~ 4.1.2 신뢰할수 있는 데이터 전송통로인 TCP , TCP 스트림
 
 TCP는 IP패킷(IP 데이터그램) 이라고 불리는 작은 조각을 통해 데이터를 전송한다.
