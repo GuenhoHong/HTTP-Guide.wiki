@@ -12,7 +12,7 @@
 
 * TCP/IP 커넥션 순서
 
-(1) 브라우저가 www.joes-hardware.com 이라는 호스트명을 추출한다
+(1) 브라우저가 > www.joes-hardware.com 이라는 호스트명을 추출한다
 
 (2) 브라우저가 이 호스트명에 대한 IP 주소를 찾는다
 
@@ -37,9 +37,9 @@ HTTP에 보안기능을 더한 HTTPS는 TLS,SSL 이라고도 불리며 HTTP와 T
 
 * HTTP와 HTTPS의 네트워크 프로토콜 스택
 
-> HTTP(애플리 케이션 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) > HTTP
+* HTTP(애플리 케이션 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) -> HTTP
 
-
+* HTTP(애플리 케이션 계층) / TLS or SSL(보안 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) -> HTTP
 
 
 
