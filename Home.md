@@ -26,7 +26,7 @@
 
 (7) 브라우저가 커넥션을 끊는다.
 
-* 신뢰할수 있는 데이터 전송통로인 TCP , TCP 스트림
+* 4.1.1~ 4.1.2 신뢰할수 있는 데이터 전송통로인 TCP , TCP 스트림
 
 TCP는 IP패킷(IP 데이터그램) 이라고 불리는 작은 조각을 통해 데이터를 전송한다.
 
@@ -39,9 +39,16 @@ HTTP에 보안기능을 더한 HTTPS는 TLS,SSL 이라고도 불리며 HTTP와 T
 
 * HTTP(애플리 케이션 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) -> HTTP
 
-* HTTP(애플리 케이션 계층) / TLS or SSL(보안 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) -> HTTP
+* HTTP(애플리 케이션 계층) / TLS or SSL(보안 계층) / TCP (전송계층) / IP(네트워크 계층) / Network Interfaces(데이터 링크 계층) -> HTTPS
 
+TCP는 세그먼트 단위로 IP패킷으로 불리는 봉투에 담아 인터넷을 통해 데이터를 전달한다
 
+*4.1.3 TCP 커넥션 유지하기
+
+PC는 여러개의 TCP 커넥션을 항상 가지고 있음 -> TCP 는 포트번호를 통해 여러개의 커넥션을 유지한다
+
+ex) IP 주소 -> '회사 번호' , 포트번호 -> '회사 내선 번호'
+![](https://t1.daumcdn.net/cfile/tistory/261E7B3958DCB74725)
 
 
 
