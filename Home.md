@@ -5,4 +5,5 @@
 * TCP/IP 커넥션이 맺어지면 -> 메세지들의 손실, 손상이 없음을 보장한다
 
 http://www.joes-hardware.com:80/power-tools.html
+
 프로토콜 / 호스트 명/ 포트번호 / 리소스 위치
