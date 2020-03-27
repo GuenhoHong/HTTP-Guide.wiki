@@ -119,6 +119,29 @@ Best : 지속 커넥션은 병렬 커넥션과 함께 사용될때 가장 효과
 
 * Keep-alive는 기본으로 사용되지는 않는다. 계속 사용하기 위해 Connection:keep-alive 요청 헤더를 보내야 한다.
 
+* Connection:keep-alive 헤더가 없다면 서버가 응답후에 커넥션을 끊을것이다.
+
+### 4.5.6 Keep-alive의 멍청한 프락시
+
+* 웹 클라이언트의 요청에 Connection: keep-alive가 있으면 TCP 커넥션을 끊지 않고 계속 유지하려고 한다.
+
+* 다만 프락시는 Connection 헤더를 이해하지 못해 해당 헤더를 삭제하지 않고 요청 그대로 다음 프락시에 전달한다
+
+![](https://geekeasier.com/wp-content/uploads/2017/05/httpatomoreillycomsourceoreillyimages96926.png)
+
+* 이로 인해 잘못된 통신이 발생한다. 따라서 프락시는 Connection 헤더와 Connection 헤더에 명시된 헤더들은 전달하면 안된다.
+
+### 4.5.8 HTTP/1.1 의 지속 커넥션
+
+* HTTP 1.1 에서는 Keep-alive 커넥션을 지원하지 않는 대신에 더 개선된 지속 커넥션을 지원한다
+
+* HTTP 1.1 클라이언트는 응답에 Connection:close 헤더가 없으면 응답 후에도 HTTP 1.1 커넥션을 유지하는 것으로 간주한다
+
+클라이언트가 Connection:close 헤더를 포함해 보냈으면 그 커넥션으로 추가적인 요청이 불가능하다.
+
+커넥션에 있는 모든 메세지가 자신의 길이 정보를 정확히 가지고 있어야 한다.
+
+HTTP 1.1 프락시는 클라이언트와 서버 각각에 대해 별도의 커넥션 지속 커넥션을 가지고 있어야 한다
 
 
 
