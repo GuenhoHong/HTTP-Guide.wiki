@@ -28,5 +28,27 @@
 
 * 신뢰할수 있는 데이터 전송통로인 TCP , TCP 스트림
 
-ㅗㅓ
+TCP는 IP패킷(IP 데이터그램) 이라고 불리는 작은 조각을 통해 데이터를 전송한다.
+
+HTTP는 IP,TCP,HTTP로 구성된 프로토콜 스택의 최상위 계층이다.
+
+HTTP에 보안기능을 더한 HTTPS는 TLS,SSL 이라고도 불리며 HTTP와 TCP사이에 있는 암호화 계층이다.
+
+HTTP -> 애플리케이션 계층
+
+TCP -> 전송 계층
+
+IP -> 네트워크 계층
+
+Network Interfaces -> 데이터 링크 계층
+
+(a) HTTP
+
+
+
+
+
+
+
+
 
