@@ -26,7 +26,7 @@
 
 (7) 브라우저가 커넥션을 끊는다.
 
-https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FbDT28j%2FbtqxAd7fkDT%2FHDE38N270DpYtlZDFZXrAK%2Fimg.png
+![](https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fk.kakaocdn.net%2Fdn%2FbDT28j%2FbtqxAd7fkDT%2FHDE38N270DpYtlZDFZXrAK%2Fimg.png)
 
 * 4.1.1~ 4.1.2 신뢰할수 있는 데이터 전송통로인 TCP , TCP 스트림
 
